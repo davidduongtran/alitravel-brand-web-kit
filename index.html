@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AliTravel — Official Brand Identity &amp; Web/Media Kit</title>
+  <link rel="icon" type="image/svg+xml" href="web/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --indigo: #1E467F;
+      --indigo-deep: #15325B;
+      --indigo-brand: #234E8C;
+      --coral: #F5623D;
+      --coral-hover: #E04F2B;
+      --cream: #FBF4E9;
+      --cream-deep: #F3E6D3;
+      --teal: #2FB6C3;
+      --ink: #1A1F2B;
+      --muted: #5A657A;
+      --border: rgba(30, 70, 127, 0.12);
+      --shadow-sm: 0 4px 16px rgba(21, 50, 91, 0.05);
+      --shadow-md: 0 12px 34px rgba(21, 50, 91, 0.10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: #F6F8FC;
+      color: var(--ink);
+      line-height: 1.6;
+      padding-bottom: 100px;
+    }
+
+    /* Sticky Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 24px;
+    }
+    .topbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .nav-brand img { height: 38px; width: auto; }
+    .nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 13px;
+      border-radius: 999px;
+      transition: all 0.18s;
+    }
+    .nav-links a:hover { background: var(--cream); color: var(--indigo); }
+    .nav-pill-cta {
+      background: var(--coral) !important;
+      color: #FFFFFF !important;
+    }
+    .nav-pill-cta:hover { background: var(--coral-hover) !important; }
+
+    /* Hero Header */
+    .hero {
+      background: linear-gradient(135deg, #15325B 0%, #1E467F 65%, #234E8C 100%);
+      color: #FFFFFF;
+      padding: 64px 24px 86px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      right: -120px;
+      top: -120px;
+      width: 480px;
+      height: 480px;
+      border-radius: 50%;
+      border: 42px solid rgba(245, 98, 61, 0.14);
+      pointer-events: none;
+    }
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245, 98, 61, 0.2);
+      border: 1px solid rgba(245, 98, 61, 0.45);
+      color: #FFB29D;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(34px, 4.5vw, 54px);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 14px;
+      letter-spacing: -0.5px;
+    }
+    .hero h1 span { color: var(--coral); }
+    .hero-sub {
+      font-size: 16px;
+      color: rgba(251, 244, 233, 0.9);
+      max-width: 580px;
+      margin-bottom: 24px;
+    }
+    .acrostic-bar {
+      display: inline-flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 10px 18px;
+      border-radius: 14px;
+      font-family: 'Nunito', sans-serif;
+      font-size: 14.5px;
+      font-weight: 800;
+    }
+    .acrostic-bar b { color: var(--coral); font-size: 17px; }
+    .hero-card {
+      background: var(--cream);
+      border-radius: 26px;
+      padding: 28px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+      border: 3px solid rgba(255, 255, 255, 0.2);
+    }
+    .hero-card img {
+      max-width: 260px;
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1240px;
+      margin: -34px auto 0;
+      padding: 0 24px;
+      position: relative;
+      z-index: 5;
+    }
+
+    /* Summary Metrics Bar */
+    .summary-strip {
+      background: #FFFFFF;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      padding: 20px 28px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 44px;
+    }
+    .stat-item {
+      border-right: 1px solid var(--border);
+      padding-right: 16px;
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-num {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--indigo);
+      line-height: 1.1;
+    }
+    .stat-num span { color: var(--coral); }
+    .stat-label { font-size: 12.5px; color: var(--muted); font-weight: 600; margin-top: 3px; }
+
+    /* Section Headings */
+    .section { margin-bottom: 56px; }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .section-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.6px;
+      color: var(--coral);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .section-title {
+      font-family: 'Nunito', sans-serif;
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--indigo);
+      letter-spacing: -0.4px;
+    }
+    .section-desc { font-size: 14.5px; color: var(--muted); margin-top: 4px; }
+
+    /* Surface Switcher */
+    .surface-switcher {
+      display: inline-flex;
+      gap: 6px;
+      background: #FFFFFF;
+      padding: 5px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .surface-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+    }
+    .surface-btn.active { background: var(--indigo); color: #FFFFFF; }
+
+    /* Logo Cards Grid */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .logo-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+    .logo-stage {
+      height: 210px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      position: relative;
+      transition: background 0.2s;
+    }
+    .logo-stage img { max-width: 92%; max-height: 162px; object-fit: contain; }
+    .bg-white { background: #FFFFFF; }
+    .bg-cream { background: var(--cream); }
+    .bg-indigo { background: var(--indigo-deep); }
+    .bg-check {
+      background-color: #F1F5F9;
+      background-image: linear-gradient(45deg, #E2E8F0 25%, transparent 25%),
+        linear-gradient(-45deg, #E2E8F0 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #E2E8F0 75%),
+        linear-gradient(-45deg, transparent 75%, #E2E8F0 75%);
+      background-size: 18px 18px;
+      background-position: 0 0, 0 9px, 9px -9px, -9px 0px;
+    }
+    .logo-meta {
+      padding: 16px 18px;
+      border-top: 1px solid var(--border);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .logo-meta h4 { font-size: 15px; font-weight: 800; color: var(--indigo); }
+    .logo-meta p { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .btn-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .dl-btn {
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      color: var(--indigo);
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s;
+    }
+    .dl-btn:hover { background: var(--indigo); color: #FFFFFF; border-color: var(--indigo); }
+    .dl-btn.primary { background: var(--coral); color: #FFFFFF; border-color: var(--coral); }
+    .dl-btn.primary:hover { background: var(--coral-hover); }
+
+    /* Studio Media Showcase */
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 22px;
+    }
+    .media-card {
+      background: #FFFFFF;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+    .media-thumb {
+      background: var(--cream);
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      cursor: zoom-in;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .media-thumb.square { aspect-ratio: 1 / 1; max-height: 360px; }
+    .media-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s; }
+    .media-thumb.contain img { object-fit: contain; padding: 12px; background: #FFFFFF; }
+    .media-thumb:hover img { transform: scale(1.03); }
+    .media-info { padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .media-info h4 { font-size: 15px; font-weight: 800; color: var(--indigo); }
+    .media-info span { font-size: 12px; color: var(--muted); display: block; }
+
+    /* Color Palette Grid */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 16px;
+    }
+    .swatch-card {
+      background: #FFFFFF;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .swatch-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .swatch-color { height: 108px; position: relative; }
+    .swatch-role {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--ink);
+    }
+    .swatch-body { padding: 14px 16px; }
+    .swatch-name { font-size: 14px; font-weight: 800; color: var(--indigo); }
+    .swatch-hex { font-family: monospace; font-size: 13px; font-weight: 700; color: var(--coral); margin: 2px 0; }
+    .swatch-use { font-size: 12px; color: var(--muted); }
+
+    /* Typography Cards */
+    .type-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .type-card {
+      background: #FFFFFF;
+      border-radius: 18px;
+      padding: 24px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .type-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--cream);
+      color: var(--coral);
+      margin-bottom: 12px;
+    }
+    .type-specimen-brand { font-family: 'Fredoka', sans-serif; font-size: 38px; font-weight: 700; color: var(--indigo); line-height: 1.1; margin-bottom: 10px; }
+    .type-specimen-slogan { font-family: 'Nunito', sans-serif; font-size: 26px; font-weight: 800; color: var(--indigo); line-height: 1.2; margin-bottom: 10px; }
+    .type-specimen-body { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; font-weight: 600; color: var(--ink); line-height: 1.4; margin-bottom: 10px; }
+    .type-meta { font-size: 12.5px; color: var(--muted); }
+
+    /* Exporter Table / Grid */
+    .exporter-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .export-tile {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .export-tile h5 { font-size: 14px; font-weight: 800; color: var(--indigo); }
+    .export-tile span { font-size: 12px; color: var(--muted); font-family: monospace; }
+
+    /* Code Box */
+    .code-panel {
+      background: #0F172A;
+      color: #E2E8F0;
+      border-radius: 16px;
+      padding: 20px 24px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      overflow-x: auto;
+      position: relative;
+      line-height: 1.65;
+    }
+    .copy-code-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: var(--coral);
+      color: #FFFFFF;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Toast & Lightbox */
+    #ali-toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--indigo-deep);
+      color: #FFFFFF;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.25s;
+      z-index: 200;
+    }
+    #ali-toast.show { opacity: 1; transform: translateY(0); }
+
+    #ali-lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.9);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 300;
+      cursor: zoom-out;
+    }
+    #ali-lightbox.open { display: flex; }
+    #ali-lightbox img { max-width: 92vw; max-height: 82vh; border-radius: 14px; box-shadow: 0 20px 60px rgba(0,0,0,0.45); }
+    #lb-cap { color: var(--cream); font-weight: 700; margin-top: 14px; font-size: 14px; }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; text-align: center; }
+      .summary-strip { grid-template-columns: repeat(2, 1fr); }
+      .stat-item { border-right: none; }
+      .type-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="nav-brand">
+        <img src="logos/alitravel-lockup-horizontal-compact.svg" alt="AliTravel" />
+      </a>
+      <div class="nav-links">
+        <a href="#logos">Logo Suite (SVG)</a>
+        <a href="#media">Studio Media</a>
+        <a href="#palette">Màu &amp; Font</a>
+        <a href="#web-kit">Web &amp; Favicon</a>
+        <a href="#social-export" class="nav-pill-cta">Xuất Social PNG</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">✦ Official Brand Identity Kit · v1.0</span>
+        <h1>Ali<span>Travel</span> Brand &amp; Media Hub</h1>
+        <p class="hero-sub">
+          Bộ nhận diện chốt chính thức theo hướng <strong>Option 1 — Compass Ring Cat</strong>, kết hợp kiểu chữ bo tròn thân thiện (dấu chấm chữ <strong>i</strong> hình chân mèo màu cam san hô) và slogan đồng bộ <strong>Amazing Local Itineraries</strong>.
+        </p>
+        <div class="acrostic-bar">
+          <span><b>A</b>mazing</span>
+          <span>·</span>
+          <span><b>L</b>ocal</span>
+          <span>·</span>
+          <span><b>I</b>tineraries</span>
+          <span style="opacity:0.6;">=</span>
+          <span style="color:#FFB29D;">ALI</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="logos/alitravel-lockup-vertical-full.svg" alt="AliTravel Master Vertical Lockup" />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Metrics Strip -->
+    <div class="summary-strip">
+      <div class="stat-item">
+        <div class="stat-num">15<span>+</span></div>
+        <div class="stat-label">Pure Vector SVG Logos &amp; Seals</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">7</div>
+        <div class="stat-label">High-Res Studio Media &amp; CIP Mockups</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">6</div>
+        <div class="stat-label">Web Dev Configs (CSS, Tailwind, PWA)</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">4K</div>
+        <div class="stat-label">1-Click Browser PNG &amp; Social Exporter</div>
+      </div>
+    </div>
+
+    <!-- SECTION 1: VECTOR LOGO SUITE -->
+    <section class="section" id="logos">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">01 · Vector Master Files</span>
+          <h2 class="section-title">Hệ Thống Logo Vector Chuẩn Web &amp; In Ấn</h2>
+          <p class="section-desc">100% đường nét Vector SVG thuần túy — sắc nét vô cực ở mọi kích thước từ Favicon 16px đến Billboard.</p>
+        </div>
+        <div class="surface-switcher">
+          <button class="surface-btn active" data-surface="white" onclick="setLogoSurface('white')">Nền Trắng</button>
+          <button class="surface-btn" data-surface="cream" onclick="setLogoSurface('cream')">Nền Cream</button>
+          <button class="surface-btn" data-surface="check" onclick="setLogoSurface('check')">Trong Suốt</button>
+          <button class="surface-btn" data-surface="indigo" onclick="setLogoSurface('indigo')">Nền Tối</button>
+        </div>
+      </div>
+
+      <div class="logo-grid">
+        <!-- 1. Vertical Full -->
+        <div class="logo-card">
+          <div class="logo-stage bg-white">
+            <img src="logos/alitravel-lockup-vertical-full.svg" alt="Vertical Full" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Master Lockup Dọc (Full Slogan)</h4>
+              <p>Poster, Splash Screen, Hồ sơ năng lực, Bao bì</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-lockup-vertical-full.svg','alitravel-vertical-full.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-lockup-vertical-full.svg',1200,'alitravel-vertical-full-1200.png')">PNG 1200</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-lockup-vertical-full.svg',3840,'alitravel-vertical-full-4k.png')">PNG 4K</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Horizontal Full -->
+        <div class="logo-card">
+          <div class="logo-stage bg-white">
+            <img src="logos/alitravel-lockup-horizontal-full.svg" alt="Horizontal Full" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Master Lockup Ngang (Full Slogan)</h4>
+              <p>Website Header, Slide, Danh thiếp, Email Banner</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-lockup-horizontal-full.svg','alitravel-horizontal-full.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-lockup-horizontal-full.svg',1600,'alitravel-horizontal-full-1600.png')">PNG HD</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-lockup-horizontal-full.svg',3840,'alitravel-horizontal-full-4k.png')">PNG 4K</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Horizontal Compact -->
+        <div class="logo-card">
+          <div class="logo-stage bg-white">
+            <img src="logos/alitravel-lockup-horizontal-compact.svg" alt="Horizontal Compact" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Navbar Lockup Gọn (Web Sticky Bar)</h4>
+              <p>Tối ưu chiều cao 36px–56px trên thanh điều hướng Web/App</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-lockup-horizontal-compact.svg','alitravel-navbar-compact.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-lockup-horizontal-compact.svg',1200,'alitravel-navbar-compact.png')">PNG HD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Dark Horizontal -->
+        <div class="logo-card">
+          <div class="logo-stage bg-indigo" data-lock-surface="true">
+            <img src="logos/alitravel-lockup-horizontal-dark.svg" alt="Horizontal Dark" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Lockup Ngang Nền Tối (Dark Mode)</h4>
+              <p>Footer Indigo, Hero trên ảnh tối, Video Intro</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-lockup-horizontal-dark.svg','alitravel-horizontal-dark.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-lockup-horizontal-dark.svg',1600,'alitravel-horizontal-dark.png')">PNG Trong Suốt</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Dark Vertical -->
+        <div class="logo-card">
+          <div class="logo-stage bg-indigo" data-lock-surface="true">
+            <img src="logos/alitravel-lockup-vertical-dark.svg" alt="Vertical Dark" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Lockup Dọc Nền Tối (Dark Mode)</h4>
+              <p>Dark Splash Screen, Bìa hồ sơ tối màu, Thẻ VIP</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-lockup-vertical-dark.svg','alitravel-vertical-dark.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-lockup-vertical-dark.svg',1200,'alitravel-vertical-dark.png')">PNG Trong Suốt</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Master Icon Color -->
+        <div class="logo-card">
+          <div class="logo-stage bg-white">
+            <img src="logos/alitravel-icon-color.svg" alt="Icon Color" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Biểu Tượng Gốc (Compass Cat Icon)</h4>
+              <p>Avatar mạng xã hội, Favicon, Map Marker, Pin</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-icon-color.svg','alitravel-icon-color.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-icon-color.svg',1024,'alitravel-icon-1024.png')">PNG 1024</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-icon-color.svg',3840,'alitravel-icon-4k.png')">PNG 4K</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. App Squircle Cream -->
+        <div class="logo-card">
+          <div class="logo-stage bg-check" data-lock-surface="true">
+            <img src="logos/alitravel-icon-squircle-cream.svg" alt="App Squircle Cream" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>App Icon Squircle (Warm Cream)</h4>
+              <p>iOS App Store, Google Play, Apple Touch Icon 180px</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-icon-squircle-cream.svg','alitravel-app-squircle-cream.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-icon-squircle-cream.svg',1024,'alitravel-app-icon-1024.png')">PNG 1024</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. App Squircle Indigo -->
+        <div class="logo-card">
+          <div class="logo-stage bg-check" data-lock-surface="true">
+            <img src="logos/alitravel-icon-squircle-indigo.svg" alt="App Squircle Indigo" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>App Icon Squircle (Deep Indigo)</h4>
+              <p>Phiên bản nổi bật trên màn hình sáng / Dark Theme</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-icon-squircle-indigo.svg','alitravel-app-squircle-indigo.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-icon-squircle-indigo.svg',1024,'alitravel-app-icon-indigo-1024.png')">PNG 1024</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Trust Shield -->
+        <div class="logo-card">
+          <div class="logo-stage bg-white">
+            <img src="logos/alitravel-trust-shield.svg" alt="Trust Shield" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Trust Shield: Ali-Picked Verified</h4>
+              <p>Tem chứng nhận điểm đến, cửa hàng đối tác, đánh giá</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-trust-shield.svg','alitravel-trust-shield.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-trust-shield.svg',1200,'alitravel-trust-shield-1200.png')">PNG HD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Wordmark Color -->
+        <div class="logo-card">
+          <div class="logo-stage bg-white">
+            <img src="logos/alitravel-wordmark-color.svg" alt="Wordmark Color" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Wordmark Only (Chữ + Dấu Chân Mèo)</h4>
+              <p>Watermark ảnh du lịch, thẻ tag, banner hẹp</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-wordmark-color.svg','alitravel-wordmark-color.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-wordmark-color.svg',1200,'alitravel-wordmark-color.png')">PNG HD</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. Icon White -->
+        <div class="logo-card">
+          <div class="logo-stage bg-indigo" data-lock-surface="true">
+            <img src="logos/alitravel-icon-white.svg" alt="Icon White" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Icon Đơn Sắc Trắng (All-White)</h4>
+              <p>Watermark góc video/ảnh, in lụa 1 màu trên nền đậm</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-icon-white.svg','alitravel-icon-white.svg')">SVG</button>
+              <button class="dl-btn" onclick="exportSvgToPng('logos/alitravel-icon-white.svg',1024,'alitravel-icon-white-1024.png')">PNG 1024</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. Icon Mono Black -->
+        <div class="logo-card">
+          <div class="logo-stage bg-white">
+            <img src="logos/alitravel-icon-mono-black.svg" alt="Icon Black" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <h4>Icon Đơn Sắc Đen (In Ấn / Con Dấu)</h4>
+              <p>Hóa đơn nhiệt, dấu mộc cao su, khắc laser, thêu</p>
+            </div>
+            <div class="btn-row">
+              <button class="dl-btn primary" onclick="downloadSvg('logos/alitravel-icon-mono-black.svg','alitravel-icon-mono-black.svg')">SVG</button>
+              <button class="dl-btn" onclick="downloadSvg('logos/alitravel-icon-mono-indigo.svg','alitravel-icon-mono-indigo.svg')">SVG Indigo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: STUDIO RENDERED MEDIA ASSETS -->
+    <section class="section" id="media">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">02 · Ready-To-Publish Media Renders</span>
+          <h2 class="section-title">Bộ Media &amp; Mockup Thương Hiệu Hoàn Chỉnh</h2>
+          <p class="section-desc">Bấm vào từng ảnh để xem phóng to full-screen hoặc tải trực tiếp về dùng ngay cho Website &amp; Social Media.</p>
+        </div>
+      </div>
+
+      <div class="media-grid">
+        <div class="media-card">
+          <div class="media-thumb contain" onclick="openLightbox('media/alitravel-master-vertical-white.jpg','Master Vertical Logo — Studio White')">
+            <img src="media/alitravel-master-vertical-white.jpg" alt="Master Vertical Logo" />
+          </div>
+          <div class="media-info">
+            <div>
+              <h4>Master Logo Dọc (Studio White)</h4>
+              <span>1:1 · Avatar, Bìa hồ sơ, Press Kit</span>
+            </div>
+            <a class="dl-btn primary" href="media/alitravel-master-vertical-white.jpg" download="alitravel-master-vertical.jpg">Tải JPG</a>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <div class="media-thumb contain" onclick="openLightbox('media/alitravel-master-horizontal-white.jpg','Master Horizontal Logo — Studio White')">
+            <img src="media/alitravel-master-horizontal-white.jpg" alt="Master Horizontal Logo" />
+          </div>
+          <div class="media-info">
+            <div>
+              <h4>Master Logo Ngang (Studio White)</h4>
+              <span>16:9 · Website Header, Pitch Deck</span>
+            </div>
+            <a class="dl-btn primary" href="media/alitravel-master-horizontal-white.jpg" download="alitravel-master-horizontal.jpg">Tải JPG</a>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <div class="media-thumb" onclick="openLightbox('media/alitravel-dark-banner-16x9.jpg','Dark-Mode Horizontal Banner — Deep Indigo')">
+            <img src="media/alitravel-dark-banner-16x9.jpg" alt="Dark Mode Horizontal Banner" />
+          </div>
+          <div class="media-info">
+            <div>
+              <h4>Banner Nền Tối (Dark Mode Indigo)</h4>
+              <span>16:9 · Video Intro, Dark Footer, Cover</span>
+            </div>
+            <a class="dl-btn primary" href="media/alitravel-dark-banner-16x9.jpg" download="alitravel-dark-banner-16x9.jpg">Tải JPG</a>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <div class="media-thumb" onclick="openLightbox('media/alitravel-web-og-cover-16x9.jpg','Website Hero & Open Graph Cover Banner')">
+            <img src="media/alitravel-web-og-cover-16x9.jpg" alt="Web OG & Cover Banner" />
+          </div>
+          <div class="media-info">
+            <div>
+              <h4>Web OG Share / Facebook &amp; Hero Cover</h4>
+              <span>16:9 · Chia sẻ link FB/Zalo, Banner Web</span>
+            </div>
+            <a class="dl-btn primary" href="media/alitravel-web-og-cover-16x9.jpg" download="alitravel-web-og-cover.jpg">Tải JPG</a>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <div class="media-thumb square" onclick="openLightbox('media/alitravel-social-post-1x1.jpg','Social Media Launch Post 1:1')">
+            <img src="media/alitravel-social-post-1x1.jpg" alt="Social Launch Post 1x1" />
+          </div>
+          <div class="media-info">
+            <div>
+              <h4>Social Launch Key Visual (1:1)</h4>
+              <span>Instagram / Facebook / Threads Post</span>
+            </div>
+            <a class="dl-btn primary" href="media/alitravel-social-post-1x1.jpg" download="alitravel-social-post-1x1.jpg">Tải JPG</a>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <div class="media-thumb contain" onclick="openLightbox('media/alitravel-story-9x16.jpg','Vertical Story 9:16 — Instagram / TikTok / Reels')">
+            <img src="media/alitravel-story-9x16.jpg" alt="Vertical Story 9x16" />
+          </div>
+          <div class="media-info">
+            <div>
+              <h4>Vertical Story &amp; Reels Cover (9:16)</h4>
+              <span>Instagram Story / TikTok / FB Story</span>
+            </div>
+            <a class="dl-btn primary" href="media/alitravel-story-9x16.jpg" download="alitravel-story-9x16.jpg">Tải JPG</a>
+          </div>
+        </div>
+
+        <div class="media-card" style="grid-column: 1 / -1;">
+          <div class="media-thumb" style="aspect-ratio: 21 / 9;" onclick="openLightbox('media/alitravel-brand-cip-mockup-16x9.jpg','AliTravel Brand Identity & Physical CIP Showcase')">
+            <img src="media/alitravel-brand-cip-mockup-16x9.jpg" alt="Brand CIP Mockup Showcase" />
+          </div>
+          <div class="media-info">
+            <div>
+              <h4>Ứng Dụng Thực Tế &amp; Bộ CIP Thương Hiệu (App · Namecard · Luggage Tag · Tote Bag · Trust Pin)</h4>
+              <span>16:9 Studio Flat-lay · Hồ sơ giới thiệu đối tác &amp; Slide pitching</span>
+            </div>
+            <a class="dl-btn primary" href="media/alitravel-brand-cip-mockup-16x9.jpg" download="alitravel-brand-cip-showcase.jpg">Tải JPG</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: COLOR PALETTE & TYPOGRAPHY -->
+    <section class="section" id="palette">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">03 · Color &amp; Typography System</span>
+          <h2 class="section-title">Bảng Màu Chính Thức &amp; Hệ Chữ Thương Hiệu</h2>
+          <p class="section-desc">Bấm vào từng ô màu để sao chép mã HEX tức thì vào clipboard.</p>
+        </div>
+      </div>
+
+      <div class="palette-grid" style="margin-bottom: 28px;">
+        <div class="swatch-card" onclick="copyText('#1E467F', 'True North Indigo #1E467F')">
+          <div class="swatch-color" style="background:#1E467F;"><span class="swatch-role">Primary 60%</span></div>
+          <div class="swatch-body">
+            <div class="swatch-name">True North Indigo</div>
+            <div class="swatch-hex">#1E467F</div>
+            <div class="swatch-use">Logo Cat, Wordmark, Tiêu đề chính</div>
+          </div>
+        </div>
+        <div class="swatch-card" onclick="copyText('#F5623D', 'Compass Coral #F5623D')">
+          <div class="swatch-color" style="background:#F5623D;"><span class="swatch-role">Accent 15%</span></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Compass Coral</div>
+            <div class="swatch-hex">#F5623D</div>
+            <div class="swatch-use">Vành la bàn, Dấu chân mèo, Nút CTA</div>
+          </div>
+        </div>
+        <div class="swatch-card" onclick="copyText('#FBF4E9', 'Heritage Cream #FBF4E9')">
+          <div class="swatch-color" style="background:#FBF4E9; border-bottom:1px solid #EDE0CC;"><span class="swatch-role">Canvas 20%</span></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Heritage Cream</div>
+            <div class="swatch-hex">#FBF4E9</div>
+            <div class="swatch-use">Nền Website ấm áp, Card, Bao bì</div>
+          </div>
+        </div>
+        <div class="swatch-card" onclick="copyText('#2FB6C3', 'Coastal Teal #2FB6C3')">
+          <div class="swatch-color" style="background:#2FB6C3;"><span class="swatch-role">Support 5%</span></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Coastal Teal</div>
+            <div class="swatch-hex">#2FB6C3</div>
+            <div class="swatch-use">Bản đồ, Sóng biển, Nhãn Verified</div>
+          </div>
+        </div>
+        <div class="swatch-card" onclick="copyText('#15325B', 'Midnight Indigo #15325B')">
+          <div class="swatch-color" style="background:#15325B;"><span class="swatch-role">Dark Surface</span></div>
+          <div class="swatch-body">
+            <div class="swatch-name">Midnight Indigo</div>
+            <div class="swatch-hex">#15325B</div>
+            <div class="swatch-use">Footer, Dark Mode, Slide bìa tối</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="type-grid">
+        <div class="type-card">
+          <span class="type-badge">Brand Display · Wordmark</span>
+          <div class="type-specimen-brand">AliTravel</div>
+          <p class="type-meta"><strong>Fredoka (Bold 700 / SemiBold 600)</strong> — Font bo tròn mũm mĩm, thân thiện và vui tươi cho Logo Wordmark và Hero Headlines. Hỗ trợ tốt tiếng Việt &amp; Latin Extended.</p>
+        </div>
+        <div class="type-card">
+          <span class="type-badge">Slogan &amp; Section Headings</span>
+          <div class="type-specimen-slogan">Amazing Local Itineraries</div>
+          <p class="type-meta"><strong>Nunito (ExtraBold 800 / Bold 700)</strong> — Đường nét bo tròn nhẹ đồng điệu với Fredoka, độ đọc cực cao cho Slogan, tiêu đề section và nút CTA.</p>
+        </div>
+        <div class="type-card">
+          <span class="type-badge">UI &amp; Body Content</span>
+          <div class="type-specimen-body">Khám phá hành trình bản địa đích thực.</div>
+          <p class="type-meta"><strong>Plus Jakarta Sans (400–700)</strong> — Hiện đại, sạch sẽ, hiển thị dấu tiếng Việt hoàn hảo cho đoạn văn dài, lịch trình tour và giao diện web/app.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 1-CLICK SOCIAL & FAVICON PNG EXPORTER -->
+    <section class="section" id="social-export">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">04 · Instant Pixel-Exact PNG Exporter</span>
+          <h2 class="section-title">Xuất Nhanh Bộ Favicon Web &amp; Kích Thước Social Media</h2>
+          <p class="section-desc">Xuất trực tiếp file PNG đúng kích thước tiêu chuẩn từng nền tảng từ nguồn Vector SVG gốc.</p>
+        </div>
+      </div>
+
+      <div class="exporter-grid">
+        <div class="export-tile">
+          <div><h5>Favicon Web (32px)</h5><span>32 × 32 px · PNG</span></div>
+          <button class="dl-btn primary" onclick="exportSvgToPng('web/favicon.svg',32,'favicon-32x32.png')">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>Apple Touch Icon</h5><span>180 × 180 px · Cream</span></div>
+          <button class="dl-btn primary" onclick="exportSvgToPng('logos/alitravel-icon-squircle-cream.svg',180,'apple-touch-icon.png')">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>PWA Android Icon</h5><span>192 × 192 px · Cream</span></div>
+          <button class="dl-btn primary" onclick="exportSvgToPng('logos/alitravel-icon-squircle-cream.svg',192,'icon-192x192.png')">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>PWA Splash / Store</h5><span>512 × 512 px · Cream</span></div>
+          <button class="dl-btn primary" onclick="exportSvgToPng('logos/alitravel-icon-squircle-cream.svg',512,'icon-512x512.png')">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>Social Avatar (Cream)</h5><span>1080 × 1080 px · FB/IG/TT</span></div>
+          <button class="dl-btn" onclick="exportSocialCanvas({width:1080,height:1080,bg:'#FBF4E9',theme:'light',title:'Avatar Cream',filename:'alitravel-avatar-cream-1080.png',layout:'avatar'})">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>Social Avatar (Indigo)</h5><span>1080 × 1080 px · Dark</span></div>
+          <button class="dl-btn" onclick="exportSocialCanvas({width:1080,height:1080,bg:'#15325B',theme:'dark',title:'Avatar Indigo',filename:'alitravel-avatar-indigo-1080.png',layout:'avatar'})">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>Facebook Cover</h5><span>820 × 312 px · Cream</span></div>
+          <button class="dl-btn" onclick="exportSocialCanvas({width:820,height:312,bg:'#FBF4E9',theme:'light',title:'Facebook Cover',filename:'alitravel-fb-cover-820x312.png'})">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>Website OG Share Card</h5><span>1200 × 630 px · Cream</span></div>
+          <button class="dl-btn" onclick="exportSocialCanvas({width:1200,height:630,bg:'#FBF4E9',theme:'light',title:'OG Image',filename:'alitravel-og-1200x630.png'})">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>LinkedIn Company Cover</h5><span>1128 × 191 px · Indigo</span></div>
+          <button class="dl-btn" onclick="exportSocialCanvas({width:1128,height:191,bg:'#15325B',theme:'dark',title:'LinkedIn Cover',filename:'alitravel-linkedin-1128x191.png'})">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>Twitter / X Header</h5><span>1500 × 500 px · Indigo</span></div>
+          <button class="dl-btn" onclick="exportSocialCanvas({width:1500,height:500,bg:'#15325B',theme:'dark',title:'X Header',filename:'alitravel-x-header-1500x500.png'})">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>YouTube Channel Banner</h5><span>2560 × 1440 px · Indigo</span></div>
+          <button class="dl-btn" onclick="exportSocialCanvas({width:2560,height:1440,bg:'#15325B',theme:'dark',title:'YouTube Art',filename:'alitravel-youtube-2560x1440.png'})">Xuất PNG</button>
+        </div>
+        <div class="export-tile">
+          <div><h5>Email Header Banner</h5><span>600 × 200 px · Cream</span></div>
+          <button class="dl-btn" onclick="exportSocialCanvas({width:600,height:200,bg:'#FBF4E9',theme:'light',title:'Email Header',filename:'alitravel-email-header-600x200.png'})">Xuất PNG</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: WEB DEV HANDOFF SNIPPET -->
+    <section class="section" id="web-kit">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">05 · Web Developer Handoff</span>
+          <h2 class="section-title">Tích Hợp Nhanh Cho Website (HTML / CSS / Tailwind)</h2>
+          <p class="section-desc">Các file cấu hình đã được tạo sẵn trong thư mục <code>web/</code> — copy trực tiếp vào dự án.</p>
+        </div>
+      </div>
+
+      <div class="code-panel">
+        <button class="copy-code-btn" onclick="copyText(document.getElementById('dev-snippet').textContent, 'Web Head &amp; CSS Snippet')">Copy Snippet</button>
+<pre id="dev-snippet">&lt;!-- 1. Google Fonts (Fredoka + Nunito + Plus Jakarta Sans) --&gt;
+&lt;link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=Nunito:wght@700;800&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet" /&gt;
+
+&lt;!-- 2. Favicon &amp; PWA --&gt;
+&lt;link rel="icon" type="image/svg+xml" href="/favicon.svg" /&gt;
+&lt;link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" /&gt;
+&lt;link rel="manifest" href="/site.webmanifest" /&gt;
+&lt;meta name="theme-color" content="#1E467F" /&gt;
+
+&lt;!-- 3. CSS Tokens --&gt;
+:root {
+  --ali-indigo: #1E467F;
+  --ali-indigo-deep: #15325B;
+  --ali-coral: #F5623D;
+  --ali-cream: #FBF4E9;
+  --ali-teal: #2FB6C3;
+  --font-brand: 'Fredoka', ui-rounded, sans-serif;
+  --font-heading: 'Nunito', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}</pre>
+      </div>
+    </section>
+  </main>
+
+  <div id="ali-toast">Đã sao chép!</div>
+  <div id="ali-lightbox" onclick="closeLightbox()">
+    <img id="lb-img" src="" alt="Preview" />
+    <div id="lb-cap"></div>
+  </div>
+
+  <script src="web/exporter.js"></script>
+</body>
+</html>
+

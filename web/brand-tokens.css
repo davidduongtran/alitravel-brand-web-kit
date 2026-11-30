@@ -1,0 +1,71 @@
+/* ==========================================================================
+   AliTravel — Amazing Local Itineraries
+   Official Web Brand Design Tokens (v1.0)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  /* --- Core Brand Palette --- */
+  --ali-indigo: #1E467F;           /* Primary Brand — Cat Silhouette & Wordmark */
+  --ali-indigo-deep: #15325B;      /* Dark Surfaces / Headers / Footers */
+  --ali-indigo-brand: #234E8C;     /* Interactive Links / Focus States */
+  --ali-indigo-soft: #EBF1F9;      /* Subtle Tinted Badges & Cards */
+
+  --ali-coral: #F5623D;            /* Signature Accent — Compass Ring, Paw Dot & Primary CTA */
+  --ali-coral-hover: #E04F2B;      /* Primary Button Hover */
+  --ali-coral-soft: #FFF0EC;       /* Warm Accent Pill Surface */
+
+  --ali-cream: #FBF4E9;            /* Heritage Warm Canvas / Section Background */
+  --ali-cream-deep: #F3E6D3;       /* Warm Border / Secondary Surface */
+
+  --ali-teal: #2FB6C3;             /* Secondary Accent — Coastal / Map / Verified */
+  --ali-teal-soft: #E8F8FA;        /* Info Badge Surface */
+
+  /* --- Neutrals --- */
+  --ali-ink: #1A1F2B;              /* Primary Body Text (Contrast > 12:1 on White) */
+  --ali-muted: #5A657A;            /* Secondary / Caption Text */
+  --ali-border: rgba(30, 70, 127, 0.12);
+  --ali-white: #FFFFFF;
+
+  /* --- Typography --- */
+  --font-brand: 'Fredoka', 'Baloo 2', ui-rounded, 'SF Pro Rounded', sans-serif;
+  --font-heading: 'Nunito', 'Plus Jakarta Sans', -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* --- Radii (Friendly Rounded Brand Language) --- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* --- Shadows --- */
+  --shadow-card: 0 6px 24px rgba(21, 50, 91, 0.06);
+  --shadow-float: 0 14px 40px rgba(21, 50, 91, 0.12);
+  --shadow-cta: 0 8px 20px rgba(245, 98, 61, 0.28);
+}
+
+/* --- Ready-to-Use Brand Utility Classes --- */
+.ali-font-brand { font-family: var(--font-brand); font-weight: 700; letter-spacing: -0.02em; }
+.ali-font-slogan { font-family: var(--font-heading); font-weight: 800; letter-spacing: 0.01em; }
+
+.ali-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--ali-coral);
+  color: var(--ali-white);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  padding: 12px 24px;
+  border-radius: var(--radius-pill);
+  border: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-cta);
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+.ali-btn-primary:hover {
+  background: var(--ali-coral-hover);
+  transform: translateY(-1px);
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150" width="560" height="150" role="img" aria-label="AliTravel Wordmark">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;display=swap');
+      .ali-wordmark {
+        font-family: 'Fredoka', 'Baloo 2', 'Nunito', ui-rounded, 'SF Pro Rounded', sans-serif;
+        font-weight: 700;
+        font-size: 112px;
+        letter-spacing: -1.5px;
+      }
+    </style>
+  </defs>
+  <text x="280" y="118" text-anchor="middle" fill="#1E467F" class="ali-wordmark">AlıTravel</text>
+  <g transform="translate(185, 34) scale(1.26)" fill="#F5623D">
+    <path d="M -9 3 C -9 -3 -4 -7 0 -7 C 4 -7 9 -3 9 3 C 9 7.5 4.5 9 0 7.5 C -4.5 9 -9 7.5 -9 3 Z"/>
+    <ellipse cx="-11.5" cy="-5.5" rx="3" ry="4.3" transform="rotate(-26 -11.5 -5.5)"/>
+    <ellipse cx="-4.2" cy="-12" rx="3.2" ry="4.6" transform="rotate(-9 -4.2 -12)"/>
+    <ellipse cx="4.2" cy="-12" rx="3.2" ry="4.6" transform="rotate(9 4.2 -12)"/>
+    <ellipse cx="11.5" cy="-5.5" rx="3" ry="4.3" transform="rotate(26 11.5 -5.5)"/>
+  </g>
+</svg>
